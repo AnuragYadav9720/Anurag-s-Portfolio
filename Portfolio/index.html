@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Name | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #111827; /* Dark Blue-Gray Background */
+            color: #E5E7EB; /* Light Gray Text */
+        }
+        /* Style for the active nav link */
+        .nav-link-active {
+            color: #38BDF8; /* Light Blue */
+            transform: scale(1.1);
+        }
+        .skill-badge {
+            background-color: #374151; /* Gray-700 */
+            color: #D1D5DB; /* Gray-300 */
+            padding: 0.5rem 1rem;
+            border-radius: 9999px;
+            font-size: 0.875rem;
+            font-weight: 500;
+            transition: all 0.2s ease-in-out;
+        }
+        .skill-badge:hover {
+            background-color: #4B5563; /* Gray-600 */
+            transform: translateY(-2px);
+        }
+        .project-card {
+            background-color: #1F2937; /* Gray-800 */
+            border: 1px solid #374151; /* Gray-700 */
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 15px -3px rgba(56, 189, 248, 0.1), 0 4px 6px -2px rgba(56, 189, 248, 0.05);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header & Navigation -->
+    <header id="header" class="fixed top-0 left-0 right-0 z-50 bg-gray-900/80 backdrop-blur-sm transition-all duration-300">
+        <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <!-- Replace with your name or logo -->
+            <a href="#" class="text-2xl font-bold text-sky-400">Anurag Yadav</a>
+            <nav class="hidden md:flex space-x-8">
+                <a href="#about" class="nav-link text-gray-300 hover:text-sky-400 transition duration-300">About</a>
+                <a href="#projects" class="nav-link text-gray-300 hover:text-sky-400 transition duration-300">Projects</a>
+                <a href="#skills" class="nav-link text-gray-300 hover:text-sky-400 transition duration-300">Skills</a>
+                <a href="#contact" class="nav-link text-gray-300 hover:text-sky-400 transition duration-300">Contact</a>
+            </nav>
+            <button id="mobile-menu-button" class="md:hidden text-gray-300 focus:outline-none">
+                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+            </button>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a href="#about" class="block nav-link text-gray-300 hover:text-sky-400 transition duration-300">About</a>
+            <a href="#projects" class="block nav-link text-gray-300 hover:text-sky-400 transition duration-300">Projects</a>
+            <a href="#skills" class="block nav-link text-gray-300 hover:text-sky-400 transition duration-300">Skills</a>
+            <a href="#contact" class="block nav-link text-gray-300 hover:text-sky-400 transition duration-300">Contact</a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-6">
+        
+        <!-- Hero Section -->
+        <section id="hero" class="min-h-screen flex items-center justify-center text-center">
+            <div class="max-w-3xl">
+                <h1 class="text-4xl md:text-6xl font-bold mb-4">
+                    <span class="text-gray-200">Hi, I'm [Anurag Yadav]</span>
+                    <br>
+                    <!-- Replace with your title -->
+                    <span class="text-sky-400">A Passionate Web Developer</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-400 mb-8">
+                    <!-- Replace with your short, impactful bio -->
+                    I build beautiful, responsive, and user-friendly web applications.
+                </p>
+                <a href="#projects" class="bg-sky-500 text-white font-semibold px-8 py-3 rounded-lg hover:bg-sky-600 transition duration-300 inline-block">
+                    View My Work
+                </a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">About Me</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="grid md:grid-cols-5 gap-10 items-center">
+                <div class="md:col-span-2">
+                    <!-- Replace the src with a URL to your professional photo -->
+                    <img src="my phot copy.jpg" alt="Your Name" class="rounded-lg shadow-2xl w-full h-auto object-cover">
+                </div>
+                <div class="md:col-span-3">
+                    <p class="text-gray-300 leading-relaxed text-lg">
+                        <!-- Write a few paragraphs about yourself here. -->
+                        Hello! I'm a dedicated and enthusiastic developer with a strong foundation in modern web technologies. My journey into programming started with a fascination for how things work on the internet, which quickly evolved into a passion for creating seamless digital experiences.
+                        <br><br>
+                        I specialize in front-end development using frameworks like React , I'm also working on the back-end with Node.js. I thrive on solving complex problems and am always eager to learn new skills to enhance my capabilities. When I'm not coding, I enjoy contributing to open-source projects and exploring the latest trends in technology.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="py-20 md:py-32">
+            <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">My Projects</h2>
+                <p class="text-gray-400 mt-2">Here are a few things I've built.</p>
+                <div class="w-24 h-1 bg-sky-500 mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                
+                <!-- Project 1 -->
+                <div class="project-card rounded-lg overflow-hidden">
+                    <img src="Screenshot 2025-09-13 231708.png" alt="Project 1" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Amazon Clone</h3>
+                        <p class="text-gray-400 mb-4">A brief description of the project, the problem it solves, and my role in its development.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <!-- Add tech stack tags -->
+                            <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full"><HTML></HTML></span>
+                            <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">CSS</span>
+                            <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">Javascript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Live Demo</a>
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card rounded-lg overflow-hidden">
+                    <img src="Convertor.jpg" alt="Project 2" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Text To Voice Convertor</h3>
+                        <p class="text-gray-400 mb-4">A brief description of the project, the problem it solves, and my role in its development.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full"><Html></Html></span>
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">CSS</span>
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Live Demo</a>
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card rounded-lg overflow-hidden">
+                    <img src="Screenshot 2025-09-13 232116.png" alt="Project 3" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Automatically Color Changer</h3>
+                        <p class="text-gray-400 mb-4">A brief description of the project, the problem it solves, and my role in its development.</p>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">HTML5</span>
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">CSS3</span>
+                           <span class="bg-sky-900/50 text-sky-300 text-xs font-semibold px-2.5 py-1 rounded-full">JavaScript</span>
+                        </div>
+                        <div class="flex space-x-4">
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Live Demo</a>
+                            <a href="#" class="text-sky-400 hover:text-sky-300 transition">Source Code</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="py-20 md:py-32">
+             <div class="text-center mb-12">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">My Skills</h2>
+                <p class="text-gray-400 mt-2">Technologies I love to work with.</p>
+                <div class="w-24 h-1 bg-sky-500 mx-auto mt-4 rounded"></div>
+            </div>
+            <div class="flex flex-wrap justify-center gap-4">
+                <!-- Add your skills here -->
+                <span class="skill-badge">HTML5</span>
+                <span class="skill-badge">CSS3</span>
+                <span class="skill-badge">JavaScript </span>
+               
+                <span class="skill-badge">Git & GitHub</span>
+               <span class="skill-badge">Tailwind CSS</span>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="py-20 md:py-32 text-center">
+            <div class="max-w-xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-white">Get In Touch</h2>
+                <div class="w-24 h-1 bg-sky-500 mx-auto mt-4 rounded"></div>
+                <p class="text-gray-400 mt-6 mb-8">
+                    I'm currently open to new opportunities. If you have a project in mind or just want to say hi, feel free to reach out!
+                </p>
+                <!-- Replace with your email address -->
+                <a href="mailto:your.email@example.com" id="email-link" class="bg-sky-500 text-white font-semibold px-8 py-3 rounded-lg hover:bg-sky-600 transition duration-300 inline-block">
+                    Say Hello
+                </a>
+                <div class="flex justify-center space-x-6 mt-10">
+                    <!-- Replace with your social media links -->
+                    <a href="#" target="_blank" class="text-gray-400 hover:text-sky-400 transition">
+                        <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" d="M12 2C6.477 2 2 6.477 2 12.013c0 4.418 2.865 8.167 6.839 9.49.5.092.682-.217.682-.482 0-.237-.009-.868-.014-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.531 1.032 1.531 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.031-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.203 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.338 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.001 10.001 0 0022 12.013C22 6.477 17.523 2 12 2z" clip-rule="evenodd" /></svg>
+                    </a>
+                    <a href="#" target="_blank" class="text-gray-400 hover:text-sky-400 transition">
+                       <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.23 5.635a9.165 9.165 0 00-2.585-1.875 10.29 10.29 0 00-3.125-.75c-1.23-.135-2.479-.135-3.715 0a10.29 10.29 0 00-3.125.75 9.165 9.165 0 00-2.585 1.875C4.26 6.945 3.63 8.515 3.515 10.25c-.135 2.22-.045 4.455.27 6.645.225 1.5.75 2.955 1.575 4.305a8.258 8.258 0 002.385 2.97c1.14.945 2.415 1.635 3.795 2.07.27.09.555.15.84.21.585.12 1.185.18 1.785.18s1.2-.06 1.785-.18c.285-.06.57-.12.84-.21 1.38-.435 2.655-1.125 3.795-2.07a8.258 8.258 0 002.385-2.97c.825-1.35 1.35-2.805 1.575-4.305.315-2.19.405-4.425.27-6.645-.12-1.735-.75-3.3-1.635-4.615zM9.42 16.595V7.405l7.5 4.59-7.5 4.6z" /></svg>
+                    </a>
+                    <a href="#" target="_blank" class="text-gray-400 hover:text-sky-400 transition">
+                       <svg class="w-8 h-8" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 border-t border-gray-800">
+        <div class="container mx-auto px-6 py-6 text-center text-gray-500">
+            <!-- Replace with your name -->
+            <p>&copy; 2025 [Your Name]. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const header = document.getElementById('header');
+            const mobileMenuButton = document.getElementById('mobile-menu-button');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('.nav-link');
+            const sections = document.querySelectorAll('section');
+
+            // Toggle mobile menu
+            mobileMenuButton.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // Change header background on scroll
+            window.addEventListener('scroll', () => {
+                if (window.scrollY > 50) {
+                    header.classList.add('py-2');
+                    header.classList.remove('py-4');
+                } else {
+                    header.classList.add('py-4');
+                    header.classList.remove('py-2');
+                }
+            });
+
+            // Intersection Observer for active nav link highlighting
+            const observerOptions = {
+                root: null,
+                rootMargin: '0px',
+                threshold: 0.4
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        const id = entry.target.getAttribute('id');
+                        navLinks.forEach(link => {
+                            link.classList.remove('nav-link-active');
+                            if (link.getAttribute('href') === #${id}) {
+                                link.classList.add('nav-link-active');
+                            }
+                        });
+                    }
+                });
+            }, observerOptions);
+
+            sections.forEach(section => {
+                observer.observe(section);
+            });
+            
+            // Close mobile menu when a link is clicked
+            document.querySelectorAll('#mobile-menu a').forEach(link => {
+                link.addEventListener('click', () => {
+                    mobileMenu.classList.add('hidden');
+                });
+            });
+        });
+    </script>
+</body>
+</html>
